@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="rubymod"
+version="1.0.0"
+displayName="Ruby Mod"
+description='''
+Мод добавляет рубин в Minecraft.
+This mod adds ruby to Minecraft.
+'''
+authors="RubyModAuthor"
+
+[[dependencies.rubymod]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.rubymod]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1]"
+    ordering="NONE"
+    side="BOTH"
