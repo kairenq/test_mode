@@ -1,0 +1,8 @@
+{
+  "itemGroup.testmod": "Тестовый Мод",
+  "block.testmod.magic_block": "Магический Блок",
+  "block.testmod.glowing_block": "Светящийся Блок",
+  "item.testmod.magic_crystal": "Магический Кристалл",
+  "item.testmod.glowing_dust": "Светящаяся Пыль",
+  "item.testmod.magic_staff": "Магический Посох"
+}

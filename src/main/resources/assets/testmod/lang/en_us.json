@@ -1,0 +1,8 @@
+{
+  "itemGroup.testmod": "Test Mod",
+  "block.testmod.magic_block": "Magic Block",
+  "block.testmod.glowing_block": "Glowing Block",
+  "item.testmod.magic_crystal": "Magic Crystal",
+  "item.testmod.glowing_dust": "Glowing Dust",
+  "item.testmod.magic_staff": "Magic Staff"
+}
